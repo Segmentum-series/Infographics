@@ -1,0 +1,66 @@
+[i][b]“VICTORY IS ACHIEVED THROUGH METTLE. GLORY IS ACHIEVED THROUGH METAL.”[/b][/i]
+
+[img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/Generic/Gif.gif[/img]
+
+[b]Codex Rimperialis Vehicles[/b] is a mod that brings the military vehicles of the Imperium of Man to your RimWorld. Take the field in the tanks, personnel carriers, and aircraft of the numberless Astra Militarum, the Space Marines, and even the legendary golden Custodes.
+
+This mod brings the vehicles of the now-defunct Grimworld series of mods into the "[b]Segmentum/RimDark[/b]" ecosystem, rebuilding the mod from the ground up to meet quality standards and expanding on almost every aspect of the mod at the same time while also taking advantage of new Vehicle Framework features. Field new variants like the Whirlwind artillery tank or the chemical-spewing Bane Wolf; send aircraft on bombing runs; customise your vehicles with all-new upgrades; and of course, apply colour patterns to make sure your mechanised force looks just the way you want it.
+
+[i][b]With 100 vehicle upgrades available![/b][/i]
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3654537135]Follow our collection for more "[b]Warhammer 40,000[/b]" content[/url], by REDACTED.
+
+- [i]Abomination, REDACTED's current Chairman[/i]
+
+[img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/CRV/Content.png[/img]
+
+[img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/CRV/Contents_01.png[/img]
+
+[img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/CRV/Contents_02.png[/img]
+
+[img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/CRV/FAQ.png[/img]
+
+[b]Q:[/b] Is this mod safe to be added mid-save game?
+[b]A:[/b] Yes, it should be safe to add, but removing could cause issues to your save.
+
+[b]Q:[/b] Is this mod CE compatible?
+[b]A:[/b] Currently not.
+
+[b]Q:[/b] What has changed from the vehicles in the Grimworld mods?
+[b]A:[/b] Almost everything besides most of the artwork. Descriptions, weapon loadouts, upgrades, stats, and balancing were all in need of attention, and some vehicles were barely functional or missing key attributes. We could have made them 1.7 compatible and then released the mod, but this would have felt like both a dereliction of duty and an insufficient level of quality next to the rest of the Segmentum mods. We felt we owed it to ourselves and also the players to make things the best they could be. Unfortunately this means that two vehicles were not updated and were instead removed from the mod.
+
+[b]Q:[/b] Why were the Overlord gunship and the Stormhammer tank not included?
+[b]A:[/b] Our quality standards for the mod cover artwork consistency, lore accuracy, and game balancing. Neither of these vehicles met our standards, unfortunately; the Overlord took its appearance and function from fanart rather than its description in canonical sources, and the Stormhammer was an incongruous Epic 40k version with a different art style from the rest of the mod. On top of that, it was functionally too close to the Baneblade tank for us to feel it worth the effort of redoing the art and code from scratch for it.
+
+[b]Q:[/b] What happened to making the vehicles out of parts like wheels, exhausts, and cannons?
+[b]A:[/b] We felt it was unneeded busywork and was more in line with other vehicle mods to build directly with resources rather than require an extra workbench and intermediate parts to be crafted.
+
+[b]Q:[/b] Are there garage doors?
+[b]A:[/b] Yes, and now there are even larger doors to accommodate the largest vehicles such as the Baneblade.
+
+[b]Q:[/b] Is this mod compatible with Codex Rimperialis: Grimworld?
+[b]A:[/b] Yes! The mod runs without it, but if used in tandem then it meshes to use e.g. the cogitator for research requirements, and 132mm shells as ammo for the Basilisk’s Earthshaker cannon.
+
+[b]Q:[/b] Why does this mod need Segmentum – Core and Coventech flight and expansion Core?
+[b]A:[/b] It is intended to fit into the balance and resource ecosystem of Segmentum and RimDark and also makes use of some key features from both Segmentum Core and the Coventech framework.
+
+[img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/CRV/Authors.png[/img]
+
+This mod is a creation of Coventech, with help from REDACTED and more!
+[list]
+[*]Anndra - Producer, Writer, XML coding
+[*]TwoLargeGayMen - Producer, XML coding, C# coding
+[*]BlackMarket420 - Vehicles artist
+[*]DogDough - Vehicles artist
+[*]Abomination - Graphics artist
+[/list]
+
+[img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/CRV/Thanks.png[/img]
+
+[b][url=https://creativecommons.org/licenses/by-nc-sa/4.0/] (CC BY-NC-SA 4.0)[/url][/b]
+
+[b]Do you like to see, and would like to support future developments? Become a Patreon or buy us a Coffee![/b]
+[url=https://www.patreon.com/cw/Segmentum][img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/Generic/Patreon.png[/img][/url]
+[url=https://ko-fi.com/teamredacted][img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/Generic/Kofi.png[/img][/url]
+[url=https://discord.gg/UtXexRemce][img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/Generic/Bugs.png[/img][/url]
+[b]In case of bugs, errors or other problems, join our Discord server, reach the team in the #questions channel or report a bug in #bugs. Remember to read the pinned post![/b]
