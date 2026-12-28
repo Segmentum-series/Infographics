@@ -27,7 +27,7 @@ This mod brings the vehicles of the now-defunct Grimworld series of mods into th
 [b]A:[/b] Currently not.
 
 [b]Q:[/b] What has changed from the vehicles in the Grimworld mods?
-[b]A:[/b] Almost everything besides most of the artwork. Descriptions, weapon loadouts, upgrades, stats, and balancing were all in need of attention, and some vehicles were barely functional or missing key attributes. We could have made them 1.7 compatible and then released the mod, but this would have felt like both a dereliction of duty and an insufficient level of quality next to the rest of the Segmentum mods. We felt we owed it to ourselves and also the players to make things the best they could be. Unfortunately this means that two vehicles were not updated and were instead removed from the mod.
+[b]A:[/b] Almost everything besides most of the artwork. Descriptions, weapon loadouts, upgrades, stats, and balancing were all in need of attention, and some vehicles were barely functional or missing key attributes. We could have made them 1.7 compatible and then released the mod, but this would have felt like both a dereliction of duty and an insufficient level of quality next to the rest of the Segmentum mods. We felt we owed it to ourselves and also the players to make things the best they could be. Unfortunately this means that two vehicles were not updated and were instead removed from the mod, but we feel that the inclusion of new vehicles and variants like the Thunderbolt and the Hellhound makes up for this.
 
 [b]Q:[/b] Why were the Overlord gunship and the Stormhammer tank not included?
 [b]A:[/b] Our quality standards for the mod cover artwork consistency, lore accuracy, and game balancing. Neither of these vehicles met our standards, unfortunately; the Overlord took its appearance and function from fanart rather than its description in canonical sources, and the Stormhammer was an incongruous Epic 40k version with a different art style from the rest of the mod. On top of that, it was functionally too close to the Baneblade tank for us to feel it worth the effort of redoing the art and code from scratch for it.
@@ -42,11 +42,11 @@ This mod brings the vehicles of the now-defunct Grimworld series of mods into th
 [b]A:[/b] Yes! The mod runs without it, but if used in tandem then it meshes to use e.g. the cogitator for research requirements, and 132mm shells as ammo for the Basilisk’s Earthshaker cannon.
 
 [b]Q:[/b] Why does this mod need Segmentum – Core and Coventech flight and expansion Core?
-[b]A:[/b] It is intended to fit into the balance and resource ecosystem of Segmentum and RimDark and also makes use of some key features from both Segmentum Core and the Coventech framework.
+[b]A:[/b] It is intended to fit into the balance and resource ecosystem of Segmentum and RimDark and also makes use of some key features from both Segmentum Core and the Coventech framework, such as true flight for some of the aircraft.
 
 [img]https://raw.githubusercontent.com/Segmentum-series/Infographics/refs/heads/main/CRV/Authors.png[/img]
 
-This mod is a creation of Coventech, with help from REDACTED and more!
+This mod is a creation of REDACTED, a collective of coders, artists, writers and more, making mods for RimWorld. It builds on work originally done for the Grimworld series of mods.
 [list]
 [*]Anndra - Producer, Writer, XML coding
 [*]TwoLargeGayMen - Producer, XML coding, C# coding
